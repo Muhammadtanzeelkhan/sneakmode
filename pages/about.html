@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About | SneakMode</title>
+  <meta name="description" content="Sneakmode — Style • Comfort • Innovation. Pakistan-born footwear label blending local craftsmanship with modern design." />
+  <style>
+    :root {
+      --bg:#000;
+      --accent:#ffd500;
+      --muted:#222;
+      --text:#f5f5f5;
+      --card:#0a0a0a;
+      --radius:14px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+    .page{max-width:1100px;margin:40px auto;padding:24px;}
+
+ body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #000;
+    }
+
+    /* Navbar Background Wrapper */
+    .nav-bg {
+      background: url("https://images-cdn.ubuy.co.in/63521f3bcd5bfd25e176d4b7-ygyt-canvas-wall-art-for-sneaker-michael.jpg") no-repeat center center/cover;
+    padding: 10px 0; /* upar niche thoda space */
+    }
+
+    nav {
+      background: rgba(0, 0, 0, 0.75); /* thoda transparent black */
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 24px;
+      border-radius: 12px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    /* Logo */
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 18px;
+      font-weight: 700;
+      color: #fff;
+      text-decoration: none;
+    }
+    .logo img {
+      height: 28px;
+    }
+
+    /* Links */
+    .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 500;
+      transition: color .2s ease;
+    }
+    .nav-links a:hover {
+      color: #ffd500;
+    }
+
+
+    /* Navbar */
+    nav {
+      background: var(--card);
+      padding:14px 24px;
+      border-radius:12px;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      gap:28px;
+      margin-bottom:40px;
+      border:1px solid rgba(255,255,255,0.06);
+      flex-wrap:wrap;
+    }
+    nav a {
+      color:var(--text);
+      text-decoration:none;
+      font-size:15px;
+      font-weight:500;
+      transition:color .2s ease;
+    }
+    nav a:hover { color:var(--accent); }
+
+    /* Logo */
+    .logo {
+      display:flex;
+      align-items:center;
+      text-decoration:none;
+      gap:.6rem;
+      transition:transform .3s ease;
+      margin-right:auto;
+    }
+    .logo img { height:40px;width:auto; }
+    .logo span { font-size:1.5rem;font-weight:700;color:var(--text);transition:color .3s ease; }
+    .logo:hover span { color:var(--accent); }
+
+    /* Hero */
+    .hero { margin-bottom:32px; }
+    .hero .eyebrow { color:var(--accent); font-size:14px; margin-bottom:8px; }
+    .hero .lead { font-size:1.1rem; line-height:1.6; color:#d1d1d1; }
+
+    /* Sections */
+    section { margin:32px 0; }
+    section h2 { color:var(--accent); margin-bottom:12px; }
+    section p { color:#d9d9d9; line-height:1.6; }
+
+    .features { display:flex; gap:20px; flex-wrap:wrap; margin-top:14px; }
+    .feature {
+      flex:1 1 30%;
+      background:var(--card);
+      padding:16px;
+      border-radius:12px;
+      border:1px solid rgba(255,255,255,0.06);
+    }
+    .feature h3 { margin-top:0;color:var(--accent); }
+
+    /* Sidebar */
+    aside { margin-top:40px; }
+    aside h2 { color:var(--accent); margin-bottom:10px; }
+    .quick-facts { display:flex; gap:20px; flex-wrap:wrap; margin:12px 0; }
+    .fact {
+      background:var(--card);
+      padding:10px 14px;
+      border-radius:10px;
+      border:1px solid rgba(255,255,255,0.08);
+      font-size:14px;
+    }
+    .fact strong { display:block; color:var(--accent); }
+    ul { padding-left:20px; }
+    ul li { margin-bottom:8px; }
+
+    /* Contact CTA */
+    .contact .btn-accent {
+      display:inline-block;
+      background:var(--accent);
+      color:#000;
+      font-weight:700;
+      padding:10px 14px;
+      border-radius:10px;
+      text-decoration:none;
+      margin:6px 0;
+    }
+    .socials { display:flex; gap:14px; margin-top:8px; }
+    .socials a { color:var(--text); text-decoration:none; font-size:14px; }
+    .socials a:hover { color:var(--accent); }
+
+    /* Footer */
+    footer { margin-top:40px;text-align:center;color:#bdbdbd;font-size:13px; }
+
+    /* Responsive */
+    @media(max-width:900px){
+      .features{flex-direction:column;}
+      .quick-facts{flex-direction:column;}
+      nav { justify-content:center; }
+      .logo { margin:0 auto 10px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <!-- Navbar -->
+    <div class="nav-bg">
+    <nav>
+      <!-- Logo -->
+      <a href="../index.html" class="logo">
+        <img src="../img/logo1.png" alt="Logo">
+        SneakMode
+      </a>
+
+      <!-- Links -->
+      <div class="nav-links">
+        <a href="../index.html">Home</a>
+        <a href="../pages/product.html">Products</a>
+        <a href="./about.html">About</a>
+        <a href="./contact.html">Contact Us</a>
+        <a href="./login.html">Login</a>
+      </div>
+    </nav>
+  </div>
+
+    <!-- Hero -->
+    <div class="hero">
+      <div class="eyebrow">Pakistan-born footwear</div>
+      <p class="lead">Sneakmode blends local craftsmanship with modern design. We create shoes that feel great, look better, and last longer—built for daily wear, weekend plans, and everything in between.</p>
+    </div>
+
+    <!-- Sections -->
+    <section id="who-we-are">
+      <h2>Who We Are</h2>
+      <p>From everyday beaters to statement silhouettes, our team obsess over fit, materials, and durability. Every pair is tested for comfort, breathability, and all-day performance.</p>
+      <div class="features">
+        <div class="feature">
+          <h3>Locally crafted uppers</h3>
+          <p>Precision stitching and traditional techniques.</p>
+        </div>
+        <div class="feature">
+          <h3>Cushioned midsoles</h3>
+          <p>Engineered for long wear and support.</p>
+        </div>
+        <div class="feature">
+          <h3>Quality checks</h3>
+          <p>Inspected at every production stage.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="vision">
+      <h2>Our Vision</h2>
+      <p>To preserve traditional artistry while designing footwear that fits modern life—sleek, versatile, and responsibly made.</p>
+    </section>
+
+    <section id="mission">
+      <h2>Our Mission</h2>
+      <p>Deliver high-quality, comfortable, and stylish footwear—paired with transparent pricing and a customer-first experience.</p>
+    </section>
+
+    <section id="materials">
+      <h2>Materials & Craft</h2>
+      <p>We hand-select materials for softness, strength, and longevity. Each pair goes through fit trials and wear tests so you can break them in fast—and keep them for seasons.</p>
+    </section>
+
+    <section id="promise">
+      <h2>The Sneakmode Promise</h2>
+      <p>If it’s not comfortable by day one and reliable by day 100, it’s not Sneakmode. We stand behind every pair.</p>
+    </section>
+
+    <!-- Sidebar -->
+    <aside>
+      <h2>Quick Facts</h2>
+      <div class="quick-facts">
+        <div class="fact"><strong>Founded</strong><span>2025</span></div>
+        <div class="fact"><strong>HQ</strong><span>Pakistan</span></div>
+        <div class="fact"><strong>Focus</strong><span>Style + Comfort</span></div>
+      </div>
+
+      <h2>What Makes Us Different</h2>
+      <ul>
+        <li><strong>Comfort First:</strong> Lightweight builds, supportive insoles, and breathable linings.</li>
+        <li><strong>Built to Last:</strong> Durable outsoles and reinforced stress points.</li>
+        <li><strong>Considered Design:</strong> Minimal aesthetics that pair with everything.</li>
+        <li><strong>Local Pride:</strong> Designed and crafted in Pakistan, supporting skilled makers.</li>
+      </ul>
+
+      <div class="contact">
+        <h2>Let’s Talk</h2>
+        <p>Questions, feedback, or collaborations? Our team replies fast.</p>
+        <p><a class="btn-accent" href="https://wa.me/923141000367" target="_blank" rel="noopener">WhatsApp: +92 314 1000367</a></p>
+
+        <div class="socials">
+          <a href="https://www.instagram.com/sneak._.mode/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.facebook.com/sneakmode" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.tiktok.com/@sneakmode" target="_blank" rel="noopener">TikTok</a>
+          <a href="https://www.youtube.com/@sneakmode" target="_blank" rel="noopener">YouTube</a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Footer -->
+    <footer>
+       <p>&copy; 2025 SneakMode. All rights reserved.</p>
+      <div>Designed with pride in Pakistan</div>
+    </footer>
+  </div>
+
+</body>
+</html>
